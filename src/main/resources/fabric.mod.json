@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "tracker",
+  "version": "${1.21.1}",
+  "name": "Accuracy Tracker",
+  "description": "A lightweight mod that tells you how good your aim is at PVP!",
+  "authors": ["horYzonboI"],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/tracker/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "net.client.TrackerClient"
+    ],
+    "main": [
+      "net.Tracker"
+    ]
+  },
+  "mixins": [
+    "tracker.mixins.json",
+    {
+      "config": "tracker.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
