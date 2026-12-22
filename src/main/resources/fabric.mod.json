@@ -11,6 +11,10 @@
   "environment": "*",
   "entrypoints": {
     "fabric-datagen": [],
+    "modmenu": [
+      "net.horyzon.accuracytracker.client.AccuracyTrackerModMenu"
+    ],
+
     "client": [
       "net.horyzon.accuracytracker.client.AccuracytrackerClient"
     ],
