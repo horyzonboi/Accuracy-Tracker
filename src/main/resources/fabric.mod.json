@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "accuracytracker",
+  "version": "${version}",
+  "name": "Accuracy Tracker",
+  "description": "Simple HUD to measure how good your aim is!",
+  "authors": ["horyzonboi"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/accuracytracker/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [],
+    "client": [
+      "net.horyzon.accuracytracker.client.AccuracytrackerClient"
+    ],
+    "main": [
+      "net.horyzon.accuracytracker.Accuracytracker"
+    ]
+  },
+  "mixins": [
+    "accuracytracker.mixins.json",
+    {
+      "config": "accuracytracker.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
