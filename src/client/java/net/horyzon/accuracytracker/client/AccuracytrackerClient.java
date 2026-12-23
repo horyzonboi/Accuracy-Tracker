@@ -31,7 +31,7 @@ public class AccuracytrackerClient implements ClientModInitializer {
     public static Integer missedTicks = 0;
     public static Integer hitTicks = 0;
     public static double accuracyExpoCalculated;
-    public static final double ALPHA = 0.02;
+    public static  double ALPHA = 0.02;
     public static double accuracyExpo = 1.0;
 
     @Override
